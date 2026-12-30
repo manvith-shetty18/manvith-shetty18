@@ -1,209 +1,187 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=220&section=header&text=K%20Manvith%20Shetty&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20CSE%20Student&descAlignY=60" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=190&section=header&text=K%20MANVITH%20SHETTY&fontSize=40&fontColor=FFFFFF&animation=fadeIn&desc=FULL%20STACK%20DEVELOPER&descAlignY=75"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Computer+Science+Engineering+Student;AI+and+Technology+Enthusiast;Learn.+Build.+Innovate." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2500&pause=1000&color=FFFFFF&background=000000&center=true&vCenter=true&width=650&lines=%3E+Initializing+developer+profile...;%3E+Full+Stack+Developer;%3E+Computer+Science+Engineering+Student;%3E+Exploring+Agentic+AI;%3E+Learn.+Build.+Innovate." />
 
 <br/>
 
 <a href="https://www.linkedin.com/in/manvith-shetty18">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://github.com/manvith-shetty18">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=manvith-shetty18&label=Profile%20Views&color=2563eb&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=manvith-shetty18&color=000000&style=for-the-badge&label=VISITORS"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## `01 // WHOAMI`
 
-I am an enthusiastic Computer Science Engineering student specializing in full-stack development, with a strong foundation in Java, React.js, and MongoDB.
+```javascript
+const developer = {
+    name: "K Manvith Shetty",
+    role: "Full Stack Developer",
+    education: "Computer Science Engineering",
+    institution: "NMAMIT",
+    cgpa: 8.30,
 
-I am passionate about building scalable web applications, exploring artificial intelligence, and applying emerging technologies to practical projects.
+    languages: ["Java", "JavaScript", "HTML", "CSS"],
+    frameworks: ["React.js", "Spring Boot", "Express"],
+    database: ["MongoDB"],
 
-- 🎓 Pursuing B.E. in Computer Science and Engineering at NMAMIT.
-- 💻 Interested in Full Stack Web Development.
-- 🤖 Exploring Agentic AI and AI-powered applications.
-- 📊 Familiar with data analytics and advanced Excel.
-- 🎨 Passionate about UI design and user-friendly applications.
-- 🤝 Interested in open-source projects and collaboration.
+    interests: [
+        "Full Stack Development",
+        "Artificial Intelligence",
+        "UI Design",
+        "Open Source"
+    ],
 
----
-
-## 🎓 Education
-
-| Institution | Qualification | Duration | CGPA |
-|---|---|---|---|
-| NMAM Institute of Technology (NMAMIT) | B.E. in Computer Science and Engineering | Present | 8.30 |
-| Vivekananda Polytechnic | Diploma in Computer Science and Engineering | 2023 – 2025 | 9.08 |
-
-### Relevant Coursework
-
-- Data Structures
-- Object-Oriented Programming
-- Database Management Systems
-- Web Technologies
-- Software Engineering
+    status: "Always Learning. Always Building."
+};
+```
 
 ---
 
-## 💼 Internship Experience
+## `02 // EDUCATION`
+
+| Institution | Qualification | CGPA |
+|---|---|---|
+| NMAM Institute of Technology | B.E. Computer Science and Engineering — Present | 8.30 |
+| Vivekananda Polytechnic | Diploma in CSE — 2023–2025 | 9.08 |
+
+**Relevant Coursework**
+
+Data Structures · Object-Oriented Programming · Database Management Systems · Web Technologies · Software Engineering
+
+---
+
+## `03 // EXPERIENCE`
 
 ### Elevance Skills
 
-**Full Stack Web Development Intern**
+`FULL STACK WEB DEVELOPMENT INTERN`
 
-📅 June 2026 – August 2026
+**18 June 2026 – 15 August 2026**
 
-- Successfully completed a Full Stack Web Development internship from 18 June to 15 August 2026.
+- Successfully completed a Full Stack Web Development internship.
 - Worked on the MovieParty web application.
 - Gained hands-on experience in full-stack application development.
-- Applied software development and problem-solving skills through practical project work.
-
-**Project:** [MovieParty](https://github.com/manvith-shetty18/MovieParty)
+- Applied software development and problem-solving skills.
 
 ### The Web People
 
-**Full Stack Development Intern**
+`FULL STACK DEVELOPMENT INTERN`
 
-📅 December 2024 – March 2025
+**December 2024 – March 2025**
 
-- Contributed to full-stack web development projects involving frontend and backend development.
-- Designed and developed responsive user interfaces using HTML, CSS, and JavaScript.
-- Built backend APIs and implemented server-side logic using Java and Express.
-- Participated in debugging, testing, and documentation to ensure smooth project delivery.
-
----
-
-## 🛠️ Technical Skills
-
-### Programming Languages
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,js,html,css" />
-
-</div>
-
-### Frameworks & Libraries
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,spring,express" />
-
-</div>
-
-### Databases
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=mongodb" />
-
-</div>
-
-### Development Tools & Platforms
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,eclipse,figma,vercel" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
-
-</div>
-
-### AI, Data Analytics & Cybersecurity
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Agentic_AI-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/Advanced_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cybersecurity_Fundamentals-111827?style=for-the-badge"/>
-
-</div>
-
-### Soft Skills
-
-Problem-Solving • Team Collaboration • Time Management
+- Contributed to frontend and backend development projects.
+- Developed responsive interfaces using HTML, CSS and JavaScript.
+- Built backend APIs using Java and Express.
+- Participated in debugging, testing and documentation.
 
 ---
 
-## 🚀 Featured Projects
+## `04 // TECH ARSENAL`
 
-### 🛒 Product Catalogue Website
+<div align="center">
 
-A full-stack web application designed to manage and display product information.
+### LANGUAGES
 
-**Features:**
+<img src="https://img.shields.io/badge/JAVA-000000?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/JAVASCRIPT-000000?style=for-the-badge&logo=javascript&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=white"/>
+
+### FRAMEWORKS
+
+<img src="https://img.shields.io/badge/REACT-000000?style=for-the-badge&logo=react&logoColor=white"/>
+<img src="https://img.shields.io/badge/SPRING_BOOT-000000?style=for-the-badge&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPRESS-000000?style=for-the-badge&logo=express&logoColor=white"/>
+
+### DATABASE
+
+<img src="https://img.shields.io/badge/MONGODB-000000?style=for-the-badge&logo=mongodb&logoColor=white"/>
+
+### TOOLS & PLATFORMS
+
+<img src="https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/ECLIPSE-000000?style=for-the-badge&logo=eclipseide&logoColor=white"/>
+<img src="https://img.shields.io/badge/FIGMA-000000?style=for-the-badge&logo=figma&logoColor=white"/>
+<img src="https://img.shields.io/badge/JIRA-000000?style=for-the-badge&logo=jira&logoColor=white"/>
+<img src="https://img.shields.io/badge/VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+
+### AI & DATA ANALYTICS
+
+<img src="https://img.shields.io/badge/AGENTIC_AI-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GEMINI_AI-000000?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/ADVANCED_EXCEL-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CYBERSECURITY_FUNDAMENTALS-000000?style=for-the-badge"/>
+
+</div>
+
+---
+
+## `05 // PROJECT DIRECTORY`
+
+### [01] PRODUCT CATALOGUE WEBSITE
+
+`React.js` `Spring Boot` `Java` `MongoDB` `Figma` `Jira`
+
+A full-stack application designed to manage and display product information.
 
 - Product management with CRUD functionality.
-- Responsive frontend developed using React.js and CSS.
-- RESTful API integration using Spring Boot.
+- Responsive frontend using React.js and CSS.
+- RESTful APIs using Spring Boot.
 - MongoDB database integration.
-- UI design using Figma and workflow management using Jira.
+- UI design and workflow management.
 
-**Tech Stack:** React.js, Spring Boot, Java, MongoDB, Figma, Jira
-
-<a href="https://github.com/manvith-shetty18/productcatalog">
-<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github"/>
-</a>
+[![Repository](https://img.shields.io/badge/VIEW_SOURCE-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manvith-shetty18/productcatalog)
 
 ---
 
-### 🤖 AI Code Reviewer Application
+### [02] AI CODE REVIEWER
 
-An AI-powered web application that analyzes source code and provides suggestions using the Gemini AI API.
+`HTML` `CSS` `JavaScript` `Java` `Express` `Gemini AI`
 
-**Features:**
+An AI-powered application that analyzes source code and provides real-time suggestions.
 
-- AI-powered source code analysis.
-- Real-time code improvement suggestions.
+- AI-powered code analysis.
+- Real-time improvement suggestions.
 - Modern and responsive user interface.
-- Backend integration using Express and Java.
 - Gemini AI API integration.
+- Backend development using Java and Express.
 
-**Tech Stack:** HTML, CSS, JavaScript, Java, Express, Gemini AI API, Figma, Jira
-
-<a href="https://github.com/manvith-shetty18/aicodeproject">
-<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github"/>
-</a>
+[![Repository](https://img.shields.io/badge/VIEW_SOURCE-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manvith-shetty18/aicodeproject)
 
 ---
 
-### 🎬 MovieParty
+### [03] MOVIEPARTY
 
-A web application developed as part of the Full Stack Web Development internship at Elevance Skills, focused on the movie-party experience.
+`Full Stack Development` `Web Application`
 
-**Highlights:**
+A web application developed during the Elevance Skills internship, focused on the movie-party experience.
 
-- Practical full-stack development project.
-- Web application development and implementation.
-- Live deployment on Vercel.
+- Practical full-stack development.
+- Web application implementation.
+- Live deployment using Vercel.
 
-<a href="https://github.com/manvith-shetty18/MovieParty">
-<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github"/>
-</a>
+[![Repository](https://img.shields.io/badge/VIEW_SOURCE-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manvith-shetty18/MovieParty)
 
-<a href="https://movie-party-three.vercel.app">
-<img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://movie-party-three.vercel.app)
 
 ---
 
-## 🏆 Certifications
+## `06 // CERTIFICATIONS`
 
-| Certification | Organization | Completion |
+| Credential | Organization | Completion |
 |---|---|---|
-| Agentic AI Application Development – 35 Hours, First Class | L&T EduTech | September 2026 |
+| Agentic AI Application Development — 35 Hours, First Class | L&T EduTech | September 2026 |
 | Advanced Excel for Data Analysts | Gradient Learnings | October 2026 |
 | Cyber Job Simulation | Deloitte – Forage | July 2026 |
 | Full Stack Web Development Internship | Elevance Skills | August 2026 |
@@ -212,63 +190,62 @@ A web application developed as part of the Full Stack Web Development internship
 
 ---
 
-## ⚡ Hackathons & Technical Events
+## `07 // HACKATHONS`
 
-### Athernex Hackathon
+### ATHERNEX HACKATHON
 
-**Certificate of Participation**
+`CERTIFICATE OF PARTICIPATION`
 
 Organized by ByteXync (DSCE) and CodeIO (BMSCE).
 
-- Participated in the Athernex Hackathon.
-- Demonstrated enthusiasm and commitment throughout the event.
-
 ---
 
-## 📊 GitHub Statistics
+## `08 // GITHUB TELEMETRY`
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=manvith-shetty18&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=manvith-shetty18&show_icons=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF&border_color=333333&rank_icon=github"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manvith-shetty18&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manvith-shetty18&layout=compact&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC&border_color=333333"/>
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=manvith-shetty18&theme=tokyonight&hide_border=true"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=manvith-shetty18&background=000000&border=333333&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=999999&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+## `09 // CONTRIBUTION ACTIVITY`
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=manvith-shetty18&theme=tokyo-night&hide_border=true&area=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=manvith-shetty18&bg_color=000000&color=FFFFFF&line=FFFFFF&point=AAAAAA&area=true&area_color=555555&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🌐 Languages & Interests
+## `10 // PERSONAL INTERESTS`
 
 **Languages:** English, Kannada, Hindi, Tulu
 
-**Interests:** Full Stack Development, Artificial Intelligence, UI Design, Open-Source Projects.
+**Interests:** Full Stack Development, Artificial Intelligence, UI Design, Open Source.
+
+**Soft Skills:** Problem-Solving, Team Collaboration, Time Management.
 
 ---
 
-## 🤝 Connect With Me
+## `11 // ESTABLISH CONNECTION`
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/manvith-shetty18">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://github.com/manvith-shetty18">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/FOLLOW_ON_GITHUB-000000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -277,12 +254,8 @@ Organized by ByteXync (DSCE) and CodeIO (BMSCE).
 
 <div align="center">
 
-### Learn. Build. Innovate.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=FFFFFF&background=000000&center=true&vCenter=true&width=550&lines=%3E+Thanks+for+visiting.;%3E+Keep+learning.+Keep+building.;%3E+End+of+transmission." />
 
-*Every project is an opportunity to learn something new.*
-
-⭐ Thanks for visiting my GitHub profile!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=120&section=footer" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=110&section=footer"/>
 
 </div>
